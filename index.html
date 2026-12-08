@@ -1,18 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="ru">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Закрывающий тег</title>
-    <link rel="stylesheet" href="./fonts/fonts.css" />
-    <link rel="stylesheet" href="./styles/variables.css" />
-    <link rel="stylesheet" href="./styles/globals.css" />
-    <link rel="stylesheet" href="./styles/style.css" />
-    <link rel="stylesheet" href="./styles/animations.css" />
-  </head>
-  <body class="page">
-    <header class="header"></header>
-    <main></main>
-    <script src="./scripts/like.js"></script>
-  </body>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Закрывающий тег</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%2324336a%22%2F%3E%3Cpath%20fill%3D%22%23ffc975%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23e16a85%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%2324336a%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%23ffc975%22%20d%3D%22M8%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" type="image/svg+xml">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <link rel="stylesheet" href="styles/globals.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body class="page">
+  <header class="header frame">
+    <p class="header__logo" aria-hidden="true">&lt;/HTML&gt;</p>
+    <h1>Закрывающий тег</h1>
+  </header>
+  <main class="content">
+    <article class="card frame">
+      <h2 class="card__title">Фритрек и нулевой спринт: Подготовка к работе</h2>
+      <div class="card__media">
+        <img class="card__image filter-1" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%2324336a%22%2F%3E%3Cpath%20fill%3D%22%23ffc975%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23e16a85%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%2324336a%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%23ffc975%22%20d%3D%22M8%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" fetchpriority="high">
+        <span class="card__label">старт</span>
+      </div>
+      <div class="card__body">
+        <p>Первый этап знакомит с редактором, браузером и тем, как открывается локальная страница. Здесь важно убедиться, что все инструменты работают и можно спокойно переходить к коду.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="card frame">
+      <h2 class="card__title">1 спринт: Я — чистый лист</h2>
+      <div class="card__media">
+        <img class="card__image filter-2" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23163a4c%22%2F%3E%3Cpath%20fill%3D%22%2394f1d3%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%2374a9e8%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%23163a4c%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%2394f1d3%22%20d%3D%22M9%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" loading="lazy">
+        <span class="card__label">разметка</span>
+      </div>
+      <div class="card__body">
+        <p>Простая HTML-страница помогает увидеть структуру документа. Заголовки, абзацы и ссылки становятся осмысленными, когда у каждой части страницы есть своё назначение.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="card frame">
+      <h2 class="card__title">1 спринт: А если не получится?</h2>
+      <div class="card__media">
+        <img class="card__image filter-3" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23302453%22%2F%3E%3Cpath%20fill%3D%22%23fab5c8%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23f5d78b%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%23302453%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%23fab5c8%22%20d%3D%22M10%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" loading="lazy">
+        <span class="card__label">поиск</span>
+      </div>
+      <div class="card__body">
+        <p>Вёрстка редко сразу совпадает с макетом. Удобнее проверить один блок в инспекторе, выяснить причину смещения и только потом переходить к следующему.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="card frame">
+      <h2 class="card__title">2 спринт: Погоня за идеалом</h2>
+      <div class="card__media">
+        <img class="card__image filter-4" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23434460%22%2F%3E%3Cpath%20fill%3D%22%23fff3b0%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23e1778c%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%23434460%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%23fff3b0%22%20d%3D%22M11%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" loading="lazy">
+        <span class="card__label">сетка</span>
+      </div>
+      <div class="card__body">
+        <p>Гриды и флексбокс помогают распределять пространство без ручного подбора координат. Один и тот же блок полезно проверить и с коротким, и с длинным текстом.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="card frame">
+      <h2 class="card__title">2 спринт: О тех, кто рядом</h2>
+      <div class="card__media">
+        <img class="card__image filter-5" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23173742%22%2F%3E%3Cpath%20fill%3D%22%239de7e1%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23e5b76d%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%23173742%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%239de7e1%22%20d%3D%22M12%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" loading="lazy">
+        <span class="card__label">доступность</span>
+      </div>
+      <div class="card__body">
+        <p>Видимый фокус, понятные подписи и логичный порядок элементов помогают пройти по странице с клавиатуры. Эти детали легче проверить, когда интерфейс уже можно использовать.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="card frame">
+      <h2 class="card__title">3 спринт: Обходные стратегии</h2>
+      <div class="card__media">
+        <img class="card__image filter-6" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%23462d4b%22%2F%3E%3Cpath%20fill%3D%22%23f4a6c0%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23e5d1ff%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%23462d4b%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%23f4a6c0%22%20d%3D%22M13%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" loading="lazy">
+        <span class="card__label">адаптив</span>
+      </div>
+      <div class="card__body">
+        <p>Если на узком экране ломается сетка, стоит найти элемент, который перестал помещаться. Иногда достаточно разрешить перенос текста или переставить колонки.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="card frame">
+      <h2 class="card__title">3 спринт: Когда опускаются руки</h2>
+      <div class="card__media">
+        <img class="card__image filter-7" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%2323385c%22%2F%3E%3Cpath%20fill%3D%22%23adccff%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23cf7da2%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%2323385c%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%23adccff%22%20d%3D%22M14%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" loading="lazy">
+        <span class="card__label">пауза</span>
+      </div>
+      <div class="card__body">
+        <p>После перерыва проще заметить лишнее правило или конфликт отступов. Полезно сохранить рабочий вариант и проверять изменения небольшими порциями.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <article class="card frame">
+      <h2 class="card__title">«Сейчас я здесь»</h2>
+      <div class="card__media">
+        <img class="card__image filter-8" src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2064%2064%22%20shape-rendering%3D%22crispEdges%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20fill%3D%22%2332433d%22%2F%3E%3Cpath%20fill%3D%22%23d5f4a4%22%20d%3D%22M28%2010h12v4h4v12h-4v4H28v-4h-4V14h4z%22%2F%3E%3Cpath%20fill%3D%22%23ffa761%22%20d%3D%22M0%2042h8v-4h8v-5h8v5h6v6h8v-7h8v-4h10v5h8v26H0z%22%2F%3E%3Cpath%20fill%3D%22%2332433d%22%20opacity%3D%22.55%22%20d%3D%22M0%2054h16v-4h14v4h16v-4h18v14H0z%22%2F%3E%3Cpath%20fill%3D%22%23d5f4a4%22%20d%3D%22M15%2020h2v2h-2z%20M48%2016h2v2h-2z%20M15%2012h2v2h-2z%22%2F%3E%3C%2Fsvg%3E" alt="Пиксельный пейзаж с солнцем над холмами" loading="lazy">
+        <span class="card__label">дальше</span>
+      </div>
+      <div class="card__body">
+        <p>Последний проект вёрстки собирает вместе переменные, состояния кнопок, адаптивность и анимацию. Он показывает, как отдельные приёмы работают на одной странице.</p>
+        <div class="card__actions">
+          <button class="card__icon-button" type="button" aria-label="Переключить отметку «Нравится»"><svg class="like-icon" viewBox="0 0 39 36" width="39" height="36" aria-hidden="true"><g class="heart"><path class="contour" d="M5 9h3V6h9v3h5V6h9v3h3v12h-3v3h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8v-3H5z"/><path class="main-body" d="M8 12h3V9h6v3h5V9h6v3h3v9h-3v3h-3v3h-3v3h-5v-3h-3v-3h-3v-3H8z"/><path class="core" d="M15 14h3v3h3v-3h3v6h-3v3h-3v-3h-3z"/></g><path class="sparks" d="M2 3h2v2H2zm16-2h2v2h-2zm17 2h2v2h-2zM1 24h2v2H1zm35 0h2v2h-2zm-18 10h2v2h-2z"/></svg></button>
+          <button class="button card__like-button" type="button"><span class="button__text">Like</span></button>
+        </div>
+      </div>
+    </article>
+    <button class="button save-button" type="button" onclick="document.getElementById('save-dialog').showModal()">
+      <svg class="disk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h15l3 3v15H3z"/><path d="M7 3v7h10V3M7 21v-7h10v7m-3-16v3"/></svg>
+      <span class="button__text">Сохранить на память</span>
+    </button>
+  </main>
+  <dialog class="save-dialog" id="save-dialog" aria-labelledby="save-title">
+    <div class="save-dialog__content"><svg class="disk-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 3h15l3 3v15H3z"/><path d="M7 3v7h10V3M7 21v-7h10v7m-3-16v3"/></svg><p id="save-title">Вставьте дискету, чтобы продолжить</p></div>
+    <form method="dialog"><button class="button" type="submit"><span class="button__text">ОК</span></button></form>
+  </dialog>
+  <script src="scripts/like.js"></script>
+</body>
 </html>
